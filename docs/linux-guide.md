@@ -48,3 +48,16 @@ mkdir test
 cd test
 touch hello.txt
 ls
+```
+
+以上命令依次完成查看当前目录、创建目录、
+进入目录以及创建文件等操作。
+
+## 6. 注意事项
+
+使用rm命令删除文件时应仔细确认文件路径，
+避免误删除重要文件。
+
+## 7. 学习资源
+
+Linux内核官方网站：https://www.kernel.org/
